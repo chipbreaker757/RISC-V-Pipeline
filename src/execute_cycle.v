@@ -11,7 +11,7 @@ wire zeroE;
 Mux_3_by_1 m7(.a(RD1E),.b(ResultW),.c(ALUResultM),.s(ForwardA_E),.d(SrcAE));
 Mux_3_by_1 m9(.a(RD2E),.b(ResultW),.c(ALUResultM),.s(ForwardB_E),.d(SrcB_E));
 mux_execute m14(.a(SrcB_E),.b(ImmExtE),.sel(ALUSrcE),.s(SrcBE));
-ALU a3(.A(SrcAE),.B(SrcBE),.Result(ResultE),.ALUControl(ALUControlE),.OverFlow(),.Carry(),.Zero(zeroE),.Negative());
+ALU a3(.A(SrcAE),.B(SrcBE),.Result(ResultE),.ALUControl(ALUControlE),.Zero(zeroE));
     PCadder branch_adder (
             .a(PCE),
             .b(ImmExtE),
